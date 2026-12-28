@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Loan Default Prediction with Ensemble Learning
 
 This project predicts whether a borrower will **not** fully repay a loan and compares single models with bagging, boosting, voting and stacking ensembles.
@@ -110,3 +111,7 @@ XGBoost scores can differ slightly between machines.
 ├── requirements.txt
 └── README.md
 ```
+=======
+# loan-default-ensemble
+loan-default-ensemble
+>>>>>>> 8aaa5a7d4a3ce9b39bc08d4870604ca31663d2ae
